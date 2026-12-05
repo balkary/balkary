@@ -52,9 +52,6 @@
 ---
 
 ## 🚀 Projects
-
-> 모든 프로젝트는 **개요 → 역할 → 기술 → 주요 내용 → 성과** 순서로 정리했습니다.
-
 ### 🏭 Smart Factory
 
 <details open>
