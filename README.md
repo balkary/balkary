@@ -169,7 +169,7 @@
 > **결정은 사람이, 초안은 AI가, 확인은 실행 결과로** 합니다.
 
 <!-- TODO: 실제로 쓰는 AI 도구 이름으로 바꾸세요 (예: Claude, ChatGPT, GitHub Copilot, Cursor) -->
-**사용 도구** : `AI 도구 이름` · `AI 도구 이름`
+**사용 도구** : `Claude` · `Claude Code` · `ChatGPT`
 
 | 단계 | 사람이 하는 일 | AI에 맡기는 일 |
 |:--|:--|:--|
