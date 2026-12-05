@@ -5,7 +5,7 @@
 ### 현장 데이터를 보고 문제를 찾고, 팀을 움직여 끝까지 결과를 내는 개발자 **윤우린**입니다
 
 <!-- TODO: 이메일 / 블로그 / 링크드인 주소를 넣으세요 -->
-[![Email](https://img.shields.io/badge/Email-your.email@example.com-1E3A5F?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![Email](https://img.shields.io/badge/Email-your.email@example.com-1E3A5F?style=flat-square&logo=gmail&logoColor=white)](mailto:yoonwoorin@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-balkary-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/balkary)
 
 </div>
