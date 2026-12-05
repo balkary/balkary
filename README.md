@@ -204,12 +204,4 @@
 - 6개 단과대 연합축제 총괄, 학기별 예산안·결산안 직접 작성
 
 ---
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=balkary&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=1E3A5F&icon_color=4A90C2&text_color=333333)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=balkary&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=1E3A5F&text_color=333333)
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90C2,100:1E3A5F&height=120&section=footer" width="100%"/>
